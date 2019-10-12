@@ -1,9 +1,11 @@
 Chemistry is a very complex subject, and it takes time to understand it just as it takes time to understand a new language. For instance, [A level Chemistry](https://www.achieversdream.com.sg/) has a large amount of content for students to cover. In most cases, students face challenges connecting topics and extracting chemistry concepts to be used in combination. 
+![About Chemistry Tuition](https://www.achieversdream.com.sg/img/home_about.jpg)
 Examiners require students not only to recall the content they learned in class but also to understand the derivation of chemical formulas. In exams, students are tasked with identifying topics pertaining to the questions and choose relevant concepts. By utilizing chemistry tuition effectively, you will be in a position to see the link between the various chemistry topics and ideas. 
 
 Tips to get the best out a [chemistry tuition](https://www.achieversdream.com.sg/) 
 Seek Understanding 
 As in the case with other sciences, there is a lot of information to learn in the chemistry subject. As you begin your JC chemistry tuition, there is so much new information that will be presented to you. The best way to approach this is to gain understanding off the fundamental concepts. When you have fully understood the fundamental concepts, you can then memorize the details. It becomes easier to remember the details once you have understood the underlying concepts.
+For more info visit us @ https://www.achieversdream.com.sg/
 
 Take good notes
 Attending your chemistry tuition regularly and paying attention is very important; however, it’s necessary to take intelligible notes so that you can further your understanding of the chemistry concepts.  By taking notes, you will also be taking down formulas and equations. It will be easier to remember the methods and the equations once you have written them down.
